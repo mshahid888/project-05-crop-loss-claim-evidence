@@ -1,0 +1,66 @@
+MIT License
+
+Copyright (c) 2026 Muhammad Shahid Nawaz
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------
+SCOPE OF THIS LICENCE
+--------------------------------------------------------------------------
+
+The MIT licence above covers ONLY the material authored in this repository:
+
+  - the source code (scripts/, notebooks/ where present)
+  - the documentation and text files written for this project
+  - the figures, maps and derived statistics produced by this project's code
+
+It does NOT cover, and the author claims no ownership of, any third-party
+dataset used, redistributed, or derived from in this repository. Each such
+dataset remains the property of its provider and is governed by that
+provider's own licence and attribution requirements, which are recorded in
+this repository's data documentation and reproduced below.
+
+--------------------------------------------------------------------------
+THIRD-PARTY DATA
+--------------------------------------------------------------------------
+
+This project processes Copernicus Sentinel-2 imagery and redistributes derived
+maps, statistics and a report. Neither the raw Sentinel-2 band files nor the NDVI
+rasters are redistributed here (they are git-ignored and regenerable from
+data/stac_manifest.json).
+
+- Copernicus Sentinel-2 MSI Level-2A surface reflectance
+  Accessed as Cloud-Optimized GeoTIFFs from the AWS Open Data "sentinel-cogs"
+  archive via the Earth Search STAC API.
+  Licence: Copernicus Sentinel data legal notice; free of charge, attribution
+  required.
+  Attribution: "Contains modified Copernicus Sentinel data (2025)."
+  The maps, statistics and report in outputs/ are derived products from this
+  source and must carry the same attribution.
+
+- GADM 4.1 administrative boundaries (level 3, Sahiwal District)
+  REDISTRIBUTED in this repository at data/sahiwal_boundary.geojson.
+  Licence: free for academic and other non-commercial use; commercial use
+  requires a licence from GADM. See https://gadm.org/license.html.
+  Attribution: "GADM 4.1 (https://gadm.org)."
+  Note: because GADM's licence restricts commercial use, the boundary file is
+  NOT covered by the MIT licence above and may not be used commercially.
+
+Users of the derived outputs in this repository must continue to satisfy the
+attribution requirements of the upstream data providers listed above.

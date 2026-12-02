@@ -1,0 +1,18 @@
+# Raw Sentinel-2 downloads (~3.8 GB) and per-tile intermediates -- regenerable
+# via scripts/, never commit these.
+data/raw/
+data/tiles/
+
+# NDVI GeoTIFFs (~350 MB) are generated artifacts (scripts/mosaic_ndvi.py)
+outputs/rasters/
+*.aux.xml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor / local tooling
+.DS_Store
+.ipynb_checkpoints/
+.claude/

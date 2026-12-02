@@ -1,0 +1,42 @@
+{
+  "ndvi_classes": {
+    "2025-03-27": {
+      "n_valid": 33398938,
+      "classes": {
+        "bare_very_low": 16.22,
+        "low": 16.41,
+        "moderate": 23.29,
+        "high": 32.34,
+        "very_high": 11.74
+      },
+      "sum_pct": 100.0
+    },
+    "2025-06-08": {
+      "n_valid": 33398934,
+      "classes": {
+        "bare_very_low": 35.14,
+        "low": 33.86,
+        "moderate": 23.76,
+        "high": 7.23,
+        "very_high": 0.0
+      },
+      "sum_pct": 99.99
+    }
+  },
+  "difference_distribution": {
+    "n_valid": 33398934,
+    "stable_threshold": 0.05,
+    "pct_decrease_gt_0.05": 68.19,
+    "pct_stable_le_0.05": 14.97,
+    "pct_increase_gt_0.05": 16.83,
+    "percentiles": {
+      "1": -0.7411,
+      "5": -0.6488,
+      "25": -0.4376,
+      "50": -0.2237,
+      "75": -0.0025,
+      "95": 0.3727,
+      "99": 0.5342
+    }
+  }
+}

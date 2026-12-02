@@ -1,0 +1,17 @@
+{
+  "notice": "SAMPLE CLAIM for demonstration only. Not a real claim, claimant, policy or insurer.",
+  "is_sample": true,
+  "crop": "wheat",
+  "place": "Sahiwal district, Punjab, Pakistan",
+  "district": "Sahiwal",
+  "claimed_event": "Crop loss / vegetation damage",
+  "claimed_period": "2025-06",
+  "pre_event_date": "2025-03-27",
+  "post_event_date": "2025-06-08",
+  "area_of_interest": {
+    "boundary_file": "data/sahiwal_boundary.geojson",
+    "gadm_name_2": "Multan",
+    "gadm_name_3": "Sahiwal",
+    "bbox_wgs84": [72.3991, 30.1688, 73.3544, 30.927]
+  }
+}
