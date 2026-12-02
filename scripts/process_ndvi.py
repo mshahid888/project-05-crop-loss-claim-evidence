@@ -35,8 +35,8 @@ from rasterio.windows import from_bounds, transform as window_transform
 
 from claim_config import AOI as CLAIM_AOI, DATES
 
-# Project root resolved from this script's location (portable; no hardcoded user paths).
-BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Claim folder (repository root unless CLAIM_DIR is set).
+from claim_config import BASE
 DATA = f"{BASE}/data"
 TILES = f"{DATA}/tiles"
 os.makedirs(TILES, exist_ok=True)

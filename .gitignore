@@ -5,6 +5,9 @@ data/tiles/
 
 # NDVI GeoTIFFs (~350 MB) are generated artifacts (scripts/mosaic_ndvi.py)
 outputs/rasters/
+examples/*/data/raw/
+examples/*/data/tiles/
+examples/*/outputs/rasters/
 *.aux.xml
 
 # Python

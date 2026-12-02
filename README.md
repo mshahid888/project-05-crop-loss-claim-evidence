@@ -15,6 +15,7 @@ evidence report with an explicit verdict and limitation.
 | Crop | Wheat |
 | Place | Sahiwal district, Punjab, Pakistan |
 | Claimed | Crop loss / vegetation damage, June 2025 |
+| Event | Not specified |
 | Pre-event image | 27 March 2025 (Sentinel-2A) |
 | Post-event image | 8 June 2025 (Sentinel-2B) |
 
@@ -23,6 +24,18 @@ evidence report with an explicit verdict and limitation.
 **Satellite evidence shows a large district-wide vegetation decrease. This is also expected from normal harvest, so it cannot confirm or reject the claimed loss.**
 
 *Limitation:* The satellite data shows the decrease but does not prove the cause (harvest and damage look similar in NDVI).
+
+## Second example: a real flood (August 2025)
+
+[`examples/flood-aug-2025/`](examples/flood-aug-2025/) applies the same pipeline to
+an illustrative rice / maize claim on the reported Ravi river flood (event date
+28 August 2025), using images from 7 August and 16 September 2025. District-wide
+NDVI rose, so it cannot confirm or reject the claim either. Sources:
+Dawn [28 Aug](https://www.dawn.com/news/1937712),
+[30 Aug](https://www.dawn.com/news/1938241),
+[5 Sep 2025](https://www.dawn.com/news/1939820/02m-acre-land-025m-residents-hit-by-ravi-sutlej-in-three-sahiwal-dists).
+
+The numbers and scope notes below describe the first (wheat) sample.
 
 ## Honest scope
 
@@ -89,6 +102,7 @@ notebooks/                  01_claim_evidence_verification.ipynb
 outputs/statistics/         summary.json, class_distribution.json
 outputs/maps/               three PNG maps
 outputs/claim_evidence_report.html
+examples/flood-aug-2025/    second example: its own claim, data and outputs
 ```
 
 The three NDVI GeoTIFFs (~350 MB) are **not** in this repository. They are

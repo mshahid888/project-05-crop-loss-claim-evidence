@@ -1,0 +1,156 @@
+{
+  "grid_m": 60,
+  "candidates": [
+    {
+      "date": "2025-08-07",
+      "tiles": 4,
+      "district_clear_pct": 100.0,
+      "district_cloud_shadow_pct": 0.0,
+      "district_nodata_pct": 0.0,
+      "tile_cloud_cover_pct": {
+        "43RBP": 0.0893,
+        "43RBQ": 5.4406,
+        "43RCP": 0.0221,
+        "43RCQ": 7.6054
+      }
+    },
+    {
+      "date": "2025-08-19",
+      "tiles": 1,
+      "district_clear_pct": 0.0,
+      "district_cloud_shadow_pct": 0.0,
+      "district_nodata_pct": 100.0,
+      "tile_cloud_cover_pct": {
+        "43RCP": 87.8879
+      }
+    },
+    {
+      "date": "2025-08-21",
+      "tiles": 1,
+      "district_clear_pct": 0.0,
+      "district_cloud_shadow_pct": 0.0,
+      "district_nodata_pct": 100.0,
+      "tile_cloud_cover_pct": {
+        "43RCP": 54.2197
+      }
+    },
+    {
+      "date": "2025-08-22",
+      "tiles": 4,
+      "district_clear_pct": 61.7,
+      "district_cloud_shadow_pct": 38.3,
+      "district_nodata_pct": 0.0,
+      "tile_cloud_cover_pct": {
+        "43RBP": 26.8041,
+        "43RBQ": 34.9899,
+        "43RCP": 24.0053,
+        "43RCQ": 33.3272
+      }
+    },
+    {
+      "date": "2025-08-27",
+      "tiles": 4,
+      "district_clear_pct": 5.4,
+      "district_cloud_shadow_pct": 94.6,
+      "district_nodata_pct": 0.0,
+      "tile_cloud_cover_pct": {
+        "43RBP": 72.5688,
+        "43RBQ": 89.0411,
+        "43RCP": 81.1206,
+        "43RCQ": 95.3379
+      }
+    },
+    {
+      "date": "2025-08-29",
+      "tiles": 1,
+      "district_clear_pct": 0.0,
+      "district_cloud_shadow_pct": 0.0,
+      "district_nodata_pct": 100.0,
+      "tile_cloud_cover_pct": {
+        "43RCP": 40.0961
+      }
+    },
+    {
+      "date": "2025-09-01",
+      "tiles": 4,
+      "district_clear_pct": 12.3,
+      "district_cloud_shadow_pct": 87.7,
+      "district_nodata_pct": 0.0,
+      "tile_cloud_cover_pct": {
+        "43RBP": 77.3884,
+        "43RBQ": 67.4403,
+        "43RCP": 77.4464,
+        "43RCQ": 73.3989
+      }
+    },
+    {
+      "date": "2025-09-03",
+      "tiles": 4,
+      "district_clear_pct": 27.3,
+      "district_cloud_shadow_pct": 72.7,
+      "district_nodata_pct": 0.0,
+      "tile_cloud_cover_pct": {
+        "43RBP": 31.408,
+        "43RBQ": 61.7768,
+        "43RCP": 65.6736,
+        "43RCQ": 94.2826
+      }
+    },
+    {
+      "date": "2025-09-06",
+      "tiles": 4,
+      "district_clear_pct": 4.0,
+      "district_cloud_shadow_pct": 96.0,
+      "district_nodata_pct": 0.0,
+      "tile_cloud_cover_pct": {
+        "43RBP": 90.0815,
+        "43RBQ": 89.1645,
+        "43RCP": 99.6361,
+        "43RCQ": 99.8115
+      }
+    },
+    {
+      "date": "2025-09-08",
+      "tiles": 1,
+      "district_clear_pct": 0.0,
+      "district_cloud_shadow_pct": 0.0,
+      "district_nodata_pct": 100.0,
+      "tile_cloud_cover_pct": {
+        "43RCP": 68.0914
+      }
+    },
+    {
+      "date": "2025-09-10",
+      "tiles": 1,
+      "district_clear_pct": 0.0,
+      "district_cloud_shadow_pct": 0.0,
+      "district_nodata_pct": 100.0,
+      "tile_cloud_cover_pct": {
+        "43RCP": 0.8277
+      }
+    },
+    {
+      "date": "2025-09-13",
+      "tiles": 1,
+      "district_clear_pct": 0.0,
+      "district_cloud_shadow_pct": 0.0,
+      "district_nodata_pct": 100.0,
+      "tile_cloud_cover_pct": {
+        "43RCP": 9.0706
+      }
+    },
+    {
+      "date": "2025-09-16",
+      "tiles": 4,
+      "district_clear_pct": 99.9,
+      "district_cloud_shadow_pct": 0.1,
+      "district_nodata_pct": 0.0,
+      "tile_cloud_cover_pct": {
+        "43RBP": 6.8663,
+        "43RBQ": 1.7781,
+        "43RCP": 0.0589,
+        "43RCQ": 0.2888
+      }
+    }
+  ]
+}

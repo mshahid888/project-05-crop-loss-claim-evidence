@@ -149,6 +149,7 @@ html = f"""<!doctype html>
     <dt>Crop</dt><dd>{CLAIM["crop"].capitalize()}</dd>
     <dt>Place</dt><dd>{CLAIM["place"]}</dd>
     <dt>Claimed</dt><dd>{CLAIM["claimed_event"]}, {month_year(CLAIM["claimed_period"])}</dd>
+    <dt>Event</dt><dd>{CLAIM["event"].capitalize()}</dd>
     <dt>Pre-event image</dt><dd>{long_date(PRE)}</dd>
     <dt>Post-event image</dt><dd>{long_date(POST)}</dd>
   </dl>

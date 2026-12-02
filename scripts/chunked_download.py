@@ -27,7 +27,7 @@ import requests
 
 CHUNK = 20 * 1024 * 1024
 
-BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from claim_config import BASE  # repository root unless CLAIM_DIR is set
 DATA = f"{BASE}/data"
 RAW = f"{DATA}/raw"
 os.makedirs(RAW, exist_ok=True)

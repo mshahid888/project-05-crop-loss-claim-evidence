@@ -13,11 +13,11 @@ import zipfile
 import io
 from pystac_client import Client
 
-from claim_config import AOI, BOUNDARY, DATES
+from claim_config import AOI, BASE, BOUNDARY, CLAIM, DATES
 
 AOI_BBOX = AOI["bbox_wgs84"]
-# Project data dir resolved from this script's location (portable; no hardcoded user paths).
-DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+DATA = os.path.join(BASE, "data")
+os.makedirs(DATA, exist_ok=True)
 
 client = Client.open("https://earth-search.aws.element84.com/v1")
 
@@ -26,7 +26,7 @@ def search(dt):
         collections=["sentinel-2-l2a"],
         bbox=AOI_BBOX,
         datetime=dt,
-        query={"eo:cloud_cover": {"lt": 5}},
+        query={"eo:cloud_cover": {"lt": CLAIM.get("max_scene_cloud", 5)}},
         limit=30,
     )
     return list(s.items())
@@ -82,18 +82,21 @@ for r in records:
     print(r["date"], r["mgrs_tile"], r["platform"], "cloud", r["cloud_cover"],
           "| assets complete:", ok, "| id:", r["id"])
 
-# --- District boundary from GADM 4.1 level 3 ---
-url = "https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_PAK_3.json.zip"
-print("downloading GADM...")
-zdata = urllib.request.urlopen(url, timeout=120).read()
-z = zipfile.ZipFile(io.BytesIO(zdata))
-name = [n for n in z.namelist() if n.endswith(".json")][0]
-gj = json.load(z.open(name))
-feat = [f for f in gj["features"]
-        if f["properties"].get("NAME_3") == AOI["gadm_name_3"]
-        and f["properties"].get("NAME_2") == AOI["gadm_name_2"]][0]
-out = {"type": "FeatureCollection", "features": [feat],
-       "crs": {"type": "name", "properties": {"name": "EPSG:4326"}}}
-with open(BOUNDARY, "w") as f:
-    json.dump(out, f)
-print("boundary saved:", feat["properties"]["GID_3"])
+if os.path.exists(BOUNDARY):
+    print("boundary exists, kept:", os.path.basename(BOUNDARY))
+else:
+    # --- District boundary from GADM 4.1 level 3 ---
+    url = "https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_PAK_3.json.zip"
+    print("downloading GADM...")
+    zdata = urllib.request.urlopen(url, timeout=120).read()
+    z = zipfile.ZipFile(io.BytesIO(zdata))
+    name = [n for n in z.namelist() if n.endswith(".json")][0]
+    gj = json.load(z.open(name))
+    feat = [f for f in gj["features"]
+            if f["properties"].get("NAME_3") == AOI["gadm_name_3"]
+            and f["properties"].get("NAME_2") == AOI["gadm_name_2"]][0]
+    out = {"type": "FeatureCollection", "features": [feat],
+           "crs": {"type": "name", "properties": {"name": "EPSG:4326"}}}
+    with open(BOUNDARY, "w") as f:
+        json.dump(out, f)
+    print("boundary saved:", feat["properties"]["GID_3"])

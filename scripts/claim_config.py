@@ -3,8 +3,10 @@ import json
 import os
 from datetime import date
 
-# Project root resolved from this file's location (portable; no hardcoded user paths).
-BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Claim folder: the repository root by default (the wheat sample), or another folder
+# holding its own claim.json, e.g. CLAIM_DIR=examples/flood-aug-2025
+BASE = os.path.abspath(os.environ.get("CLAIM_DIR")
+                       or os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 with open(f"{BASE}/claim.json", encoding="utf-8") as f:
     CLAIM = json.load(f)

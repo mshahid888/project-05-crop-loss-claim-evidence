@@ -13,8 +13,8 @@ import sys
 import rasterio
 from rasterio.windows import Window
 
-# Project root resolved from this script's location (portable; no hardcoded user paths).
-BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Claim folder (repository root unless CLAIM_DIR is set).
+from claim_config import BASE
 RAW = f"{BASE}/data/raw"
 
 files = sorted(glob.glob(f"{RAW}/*.tif"))

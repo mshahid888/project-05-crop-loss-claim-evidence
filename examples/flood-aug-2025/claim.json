@@ -1,0 +1,22 @@
+{
+  "notice": "ILLUSTRATIVE CLAIM on a real, reported flood. No real claimant, farm, policy or insurer.",
+  "is_sample": true,
+  "crop": "rice / maize",
+  "place": "Sahiwal district, Punjab, Pakistan",
+  "district": "Sahiwal",
+  "claimed_event": "Flood damage to rice / maize",
+  "claimed_period": "2025-08",
+  "event": "Ravi river flood, late August 2025",
+  "event_date": "2025-08-28",
+  "target_pre_date": "2025-08-20",
+  "target_post_date": "2025-09-05",
+  "pre_event_date": "2025-08-07",
+  "post_event_date": "2025-09-16",
+  "max_scene_cloud": 10,
+  "area_of_interest": {
+    "boundary_file": "../../data/sahiwal_boundary.geojson",
+    "gadm_name_2": "Multan",
+    "gadm_name_3": "Sahiwal",
+    "bbox_wgs84": [72.3991, 30.1688, 73.3544, 30.927]
+  }
+}

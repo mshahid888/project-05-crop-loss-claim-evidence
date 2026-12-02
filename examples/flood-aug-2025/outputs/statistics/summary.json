@@ -1,0 +1,39 @@
+{
+  "crs": "EPSG:32643",
+  "resolution_m": 10,
+  "nodata": -9999.0,
+  "dates": {
+    "2025-08-07": {
+      "file": "ndvi_2025-08-07_sahiwal.tif",
+      "n_valid": 33398416,
+      "valid_pct": 43.45,
+      "min": -0.5586,
+      "max": 0.9972,
+      "mean": 0.4013,
+      "median": 0.3966,
+      "std": 0.2285
+    },
+    "2025-09-16": {
+      "file": "ndvi_2025-09-16_sahiwal.tif",
+      "n_valid": 33373936,
+      "valid_pct": 43.42,
+      "min": -0.6566,
+      "max": 0.9996,
+      "mean": 0.5255,
+      "median": 0.583,
+      "std": 0.2593
+    }
+  },
+  "difference": {
+    "definition": "September 2025 NDVI minus August 2025 NDVI, mutually-valid pixels only",
+    "n_valid": 33373574,
+    "min": -1.2286,
+    "max": 1.018,
+    "mean": 0.124,
+    "median": 0.0724,
+    "std": 0.3074,
+    "pct_negative": 24.7,
+    "pct_stable": 20.26,
+    "pct_positive": 55.03
+  }
+}

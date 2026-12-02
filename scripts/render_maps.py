@@ -18,8 +18,8 @@ import matplotlib.pyplot as plt
 from claim_config import (BOUNDARY, DISTRICT, POST, PRE, RASTER_NAMES, long_date,
                           month_year)
 
-# Project root resolved from this script's location (portable; no hardcoded user paths).
-BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Claim folder (repository root unless CLAIM_DIR is set).
+from claim_config import BASE
 RAST = f"{BASE}/outputs/rasters"
 MAPS = f"{BASE}/outputs/maps"
 NODATA = -9999.0

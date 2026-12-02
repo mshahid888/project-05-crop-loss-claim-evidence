@@ -16,8 +16,8 @@ import rasterio
 
 from claim_config import DATES, RASTER_NAMES
 
-# Project root resolved from this script's location (portable; no hardcoded user paths).
-BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Claim folder (repository root unless CLAIM_DIR is set).
+from claim_config import BASE
 RAST = f"{BASE}/outputs/rasters"
 STAT = f"{BASE}/outputs/statistics"
 NODATA = -9999.0

@@ -1,0 +1,24 @@
+{
+  "dates": {
+    "2025-08-07": {
+      "n_valid": 33398416,
+      "mean_ndvi": 0.4013,
+      "high_veg_pct": 25.74,
+      "ndvi_below_0_km2": 23.3
+    },
+    "2025-09-16": {
+      "n_valid": 33373936,
+      "mean_ndvi": 0.5255,
+      "high_veg_pct": 48.37,
+      "ndvi_below_0_km2": 18.3
+    }
+  },
+  "change": {
+    "n_valid": 33373574,
+    "decreased_pct": 24.7,
+    "increased_pct": 55.03,
+    "newly_below_0_km2": 12.3
+  },
+  "verdict": "Satellite evidence shows no district-wide vegetation decrease: mean NDVI rose between 7 August 2025 and 16 September 2025. Some areas did lose vegetation, but district-wide data cannot confirm or reject the claimed flood damage to rice or maize.",
+  "limitation": "The satellite data shows where NDVI changed but does not prove the cause, and the first clear image (16 September 2025) is 19 days after the 28 August 2025 event, when flood water may already have receded."
+}
